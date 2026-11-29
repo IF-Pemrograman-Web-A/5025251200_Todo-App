@@ -369,7 +369,7 @@ newTodoForm.addEventListener('submit', async (e) => {
 
     const newTodoItem = {
         title: newDescInput.value.trim(),
-        description: title,
+        description: newTitleInput,
         priority: newPriorityInput.value,
         date: newDateInput.value,
         notify: newNotifyInput.value || null,
