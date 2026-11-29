@@ -368,7 +368,7 @@ newTodoForm.addEventListener('submit', async (e) => {
     await askNotificationPermission();
 
     const newTodoItem = {
-        title: newDescriptionInput.value.trim(),
+        title: newDescInput.value.trim(),
         description: title,
         priority: newPriorityInput.value,
         date: newDateInput.value,
