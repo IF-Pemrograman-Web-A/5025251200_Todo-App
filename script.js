@@ -369,10 +369,10 @@ newTodoForm.addEventListener('submit', async (e) => {
 
     const newTodoItem = {
         title: newDescInput.value.trim(),
-        description: newTitleInput,
+        description: title,
         priority: newPriorityInput.value,
         date: newDateInput.value,
-        notify: newNotifyInput.value || null,
+        notify: nxewNotifyInput.value || null,
         image: currentCapturedImage || null,
         completed: false,
         createdDate: new Date().toISOString()
