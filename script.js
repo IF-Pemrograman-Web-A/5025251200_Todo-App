@@ -372,7 +372,7 @@ newTodoForm.addEventListener('submit', async (e) => {
         description: title,
         priority: newPriorityInput.value,
         date: newDateInput.value,
-        notify: nxewNotifyInput.value || null,
+        notify: newNotifyInput.value || null,
         image: currentCapturedImage || null,
         completed: false,
         createdDate: new Date().toISOString()
